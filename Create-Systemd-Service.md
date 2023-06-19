@@ -7,7 +7,7 @@ nano led-stock-ticker.service
 
 **Step 2**: Populate the service file with the contents below. You will need to replace:
 1. `TICKER_ARGS`: The parameters/flags that apply for your setup
-2. `WorkingDirectory`: the directory where the project is located at in your device
+2. `WorkingDirectory`: the directory where the project is located
 
 ```
 [Unit]
@@ -26,7 +26,7 @@ RestartSec=10
 WantedBy=multi-user.target
 ```
 
-**Step 3**: Save the service file
+**Step 3**: Save the file
 
 
 **Step 4**: Move the file
@@ -54,4 +54,4 @@ sudo service led-stock-ticker stop
 
 **Notes:**
 
-If you just want the service for easy management and don't want automatic restarts, remove the `Restart` and `RestartSec` lines from the service files.
+If you just want the service for easy management and don't want automatic restarts, remove the `Restart` and `RestartSec` lines from the service file.
